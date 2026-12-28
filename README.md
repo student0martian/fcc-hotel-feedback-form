@@ -12,8 +12,8 @@ My site is live at: [Hotel Feedback Form](https://student0martian.github.io/fcc-
 
 ## 🛠 Built With
 
-* **HTML5** вЂ” semantic form elements (`<form>`, `<fieldset>`, `<legend>`, `<label>`, `<input>`, `<select>`, `<textarea>`)
-* **GitHub Pages** вЂ” static site hosting
+* **HTML5** — semantic form elements (`<form>`, `<fieldset>`, `<legend>`, `<label>`, `<input>`, `<select>`, `<textarea>`)
+* **GitHub Pages** — static site hosting
 
 ## ✨ Features
 
@@ -23,5 +23,5 @@ My site is live at: [Hotel Feedback Form](https://student0martian.github.io/fcc-
 
 ## 📄 License
 
-This project is licensed under the MIT License вЂ” see the [LICENSE](./LICENSE) file for details.
+This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file for details.
 
