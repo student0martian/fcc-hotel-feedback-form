@@ -2,18 +2,18 @@
 
 A semantic HTML5 practice project built as part of the [freeCodeCamp](https://freecodecamp.org) curriculum.
 
-## í´— Live Demo
+## ğŸ”— Live Demo
 
 My site is live at: [Hotel Feedback Form](https://student0martian.github.io/fcc-hotel-feedback-form/)
 
-## í³¸ Preview
+## ğŸ“¸ Preview
 
 ![Hotel Feedback Form Preview](./images/screenshot.PNG)
 
-## í»  Built With
+## ğŸ›  Built With
 
-* **HTML5** â€” semantic form elements (`<form>`, `<fieldset>`, `<legend>`, `<label>`, `<input>`, `<select>`, `<textarea>`)
-* **GitHub Pages** â€” static site hosting
+* **HTML5** Ğ²Ğ‚â€ semantic form elements (`<form>`, `<fieldset>`, `<legend>`, `<label>`, `<input>`, `<select>`, `<textarea>`)
+* **GitHub Pages** Ğ²Ğ‚â€ static site hosting
 
 ## âœ¨ Features
 
@@ -21,7 +21,7 @@ My site is live at: [Hotel Feedback Form](https://student0martian.github.io/fcc-
 * Accessible form controls linked via `for` and `id` attributes
 * Grouped radio buttons and checkboxes
 
-## í³„ License
+## ğŸ“„ License
 
-This project is licensed under the MIT License â€” see the [LICENSE](./LICENSE) file for details.
+This project is licensed under the MIT License Ğ²Ğ‚â€ see the [LICENSE](./LICENSE) file for details.
 
